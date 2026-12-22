@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Партнёрство с Иреной Пол: 40% с каждой оплаты</title>
+<meta name="description" content="Предложение для UGC-креаторов и блогеров: рекомендуй приложение Ирены Пол и получай 40% с каждой оплаты 12 месяцев, выплаты раз в неделю.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Партнёрство с Иреной Пол: 40% с каждой оплаты">
+<meta property="og:description" content="Для UGC-креаторов и блогеров. Рекомендуй приложение, которым пользуешься сама, выплаты раз в неделю.">
+<meta property="og:image" content="https://irenabio.com/partner/assets/og.jpg">
+<meta property="og:url" content="https://irenabio.com/partner/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F1F4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F1F4; --ink:#2B1433; --ink2:#4A3352; --muted:#6E5A73; --faint:#8A7790;
+  --line:#EADDE5; --card:#FFFFFF; --accent:#DB4B25; --kicker:#C2410C; --tint:#FFE9E1; --bubble:#FBEFF4;
+  --hero:linear-gradient(135deg,#FFE4D9 0%,#F9D5E5 100%);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Manrope',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 120px;display:flex;flex-direction:column;gap:44px}
+.display{font-family:'Unbounded',system-ui,sans-serif}
+.kicker{font-family:'Unbounded',system-ui,sans-serif;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--kicker);margin:0 0 8px}
+h1,h2{font-family:'Unbounded',system-ui,sans-serif;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(28px,8vw,42px);line-height:1.1}
+h2{font-weight:700;font-size:clamp(23px,6.4vw,32px);line-height:1.15}
+p{margin:0}
+.lead{font-size:18px;line-height:1.5;color:var(--ink2)}
+.note{font-size:14px;line-height:1.5;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:16px}
+
+.hero{background:var(--hero);border-radius:28px;padding:26px 22px 28px;display:flex;flex-direction:column;gap:18px}
+.big{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+@media (min-width:520px){.big{flex-direction:row;align-items:center;gap:20px}}
+.big .pct{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;font-size:clamp(76px,24vw,120px);line-height:.9;letter-spacing:-.04em;color:var(--accent)}
+.big .pct{flex:none}
+.big .sub{flex:1;min-width:0;font-family:'Unbounded',system-ui,sans-serif;font-weight:600;font-size:18px;line-height:1.3}
+
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.stat b{display:block;font-family:'Unbounded',system-ui,sans-serif;font-weight:700;font-size:clamp(24px,7vw,32px);line-height:1.1}
+.stat span{display:block;margin-top:4px;font-size:14px;line-height:1.35;color:var(--muted)}
+
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;margin:0 -18px;padding:4px 18px 8px;scrollbar-width:none}
+.shots::-webkit-scrollbar{display:none}
+.shot{flex:0 0 62%;max-width:250px;scroll-snap-align:start;margin:0;display:flex;flex-direction:column;gap:10px}
+.shot .frame{border-radius:24px;overflow:hidden;border:2px solid var(--ink);line-height:0}
+.shot img{width:100%;height:auto;display:block}
+.shot figcaption b{display:block;font-size:16px;font-weight:800}
+.shot figcaption span{display:block;font-size:14px;color:var(--muted);line-height:1.4}
+.hint{font-size:13px;color:var(--faint)}
+
+.box{background:var(--card);border:2px solid var(--accent);border-radius:24px;padding:22px 20px;display:flex;flex-direction:column;gap:14px}
+.bubbles{display:flex;flex-direction:column;gap:10px}
+.bubble{background:var(--bubble);border-radius:20px 20px 20px 6px;padding:13px 16px;font-size:16px;line-height:1.45}
+
+.rows{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:0}
+.rows div{display:grid;grid-template-columns:40% 60%;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.rows div:last-child{border-bottom:none}
+.rows dt{color:var(--muted);font-weight:600;margin:0}
+.rows dd{margin:0}
+.rows .hl{background:var(--tint)}
+.rows .hl dd{font-weight:800}
+
+table.money{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;font-size:16px}
+table.money th,table.money td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:right}
+table.money th:first-child,table.money td:first-child{text-align:left}
+table.money thead th{background:#F6E3EC;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+table.money tbody tr:last-child td{border-bottom:none;background:var(--tint)}
+table.money td{font-weight:700}
+table.money td.top{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;color:var(--kicker)}
+
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.step .n{font-family:'Unbounded',system-ui,sans-serif;font-weight:700;font-size:24px;color:var(--accent);line-height:1.1}
+.step b{font-size:16px}
+.step span{font-size:14px;color:var(--muted);line-height:1.4}
+
+.cta{background:var(--hero);border-radius:24px;padding:24px 20px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 24px;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 18px rgba(219,75,37,.28)}
+.btn:active{transform:translateY(1px)}
+.handle{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;font-size:clamp(20px,6vw,28px);color:var(--accent);text-decoration:none}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,244,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:center;transition:transform .25s ease}
+.sticky .btn{width:100%;max-width:604px}
+.sticky.hide{transform:translateY(110%)}
+@media (min-width:700px){.wrap{padding-top:40px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header class="hero">
+<p class="kicker">Предложение для <span style="white-space:nowrap">UGC-креаторов</span></p>
+<h1>Рекомендуй то, чем пользуешься сама</h1>
+<div class="big">
+<div class="pct" aria-label="40 процентов">40%</div>
+<div class="sub">с каждой оплаты твоих подписчиц, 12 месяцев, выплаты раз в неделю</div>
+</div>
+<p class="lead">Небольшой блог тоже может приносить деньги. Подписчицы видят твою жизнь и доверяют тебе, поэтому твоя рекомендация звучит как совет подруги, а не как реклама.</p>
+</header>
+
+<section>
+<div><p class="kicker">Автор приложения</p><h2>Ирена Пол</h2></div>
+<p class="lead">Блогер о женском здоровье и биохакинге. Ты рекомендуешь не безымянный продукт, а автора, которого знает миллион женщин.</p>
+<div class="stats">
+<div class="stat"><b>≈1 млн</b><span>подписчиц в Инстаграме</span></div>
+<div class="stat"><b>600+</b><span>платящих в её Телеграм-клубе</span></div>
+<div class="stat"><b>100+</b><span>отзывов на тренировки</span></div>
+<div class="stat"><b>10</b><span>спринтов в приложении</span></div>
+</div>
+</section>
+
+<section>
+<div><p class="kicker">Что ты рекомендуешь</p><h2>Приложение Ирены Пол</h2></div>
+<div class="shots">
+<figure class="shot"><div class="frame"><img src="assets/app_programs.jpg" width="870" height="1305" alt="Экран программ приложения: ЖКТ, питание, ягодицы, отношения"></div><figcaption><b>Программы</b><span>ЖКТ, питание, ягодицы, отношения</span></figcaption></figure>
+<figure class="shot"><div class="frame"><img src="assets/app_home.jpg" width="870" height="1305" alt="Главный экран приложения: ИИ-подружка, тренировки, трекеры, справочники" loading="lazy"></div><figcaption><b>Инструменты</b><span>ИИ-подружка, трекеры, справочники</span></figcaption></figure>
+<figure class="shot"><div class="frame"><img src="assets/app_workouts.jpg" width="870" height="1305" alt="Экран программы тренировок «Женское тело»" loading="lazy"></div><figcaption><b>Тренировки</b><span>видео, живот, ягодицы, тазовое дно</span></figcaption></figure>
+</div>
+<p class="hint">Листай скриншоты вбок</p>
+<p class="lead">13 € в месяц, отмена в любой момент. Тебе приложение бесплатно, пока мы работаем вместе: показываешь то, чем пользуешься сама.</p>
+</section>
+
+<section class="box">
+<div><p class="kicker">Что от тебя нужно</p><h2>Просто рассказать о приложении</h2></div>
+<p class="lead">Своими словами и когда тебе удобно: в сторис, рилс или посте. И добавить свою личную ссылку в сторис или в шапку профиля.</p>
+<p class="note" style="font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px">Например, так:</p>
+<div class="bubbles">
+<div class="bubble">«Сделала сегодня тренировку на живот из приложения Ирены Пол. Ссылка тут»</div>
+<div class="bubble">«Спросила у ИИ-подружки, какие анализы сдать, если постоянно нет сил. Делюсь ответом»</div>
+<div class="bubble">«Нашла в приложении Ирены справочник по анализам. Наконец поняла, что значит мой ферритин»</div>
+</div>
+<p class="note">Идеи подскажем, с текстом поможем. Одно правило: не обещать, что приложение вылечит.</p>
+</section>
+
+<section>
+<div><p class="kicker">Условия</p><h2>Всё честно и прозрачно</h2></div>
+<dl class="rows">
+<div class="hl"><dt>Твой доход</dt><dd>40% с каждой оплаты, 12 месяцев</dd></div>
+<div><dt>Выплаты</dt><dd>Раз в неделю, на карту или в USDT</dd></div>
+<div><dt>Ссылка</dt><dd>Личная, видно переходы и оплаты</dd></div>
+<div><dt>Приложение</dt><dd>Тебе бесплатно, пока работаем вместе</dd></div>
+<div><dt>Подруги-блогеры</dt><dd>+7% с оплат, которые приведут они</dd></div>
+<div><dt>Начисление</dt><dd>После 14 дней (окно возврата)</dd></div>
+<div><dt>Вложения</dt><dd>0 €, без плана и обязательств</dd></div>
+</dl>
+</section>
+
+<section>
+<div><p class="kicker">Сколько можно заработать</p><h2>≈1&nbsp;900 € за 100 клиенток</h2></div>
+<table class="money">
+<thead><tr><th scope="col">Оплатили</th><th scope="col">1-й месяц</th><th scope="col">Всего</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>104 €</td><td>≈380 €</td></tr>
+<tr><td>50</td><td>260 €</td><td>≈950 €</td></tr>
+<tr><td>100</td><td>520 €</td><td class="top">≈1&nbsp;900 €</td></tr>
+</tbody>
+</table>
+<p class="note">5,20 € с каждой оплаты 13 €. В среднем клиентка платит 3,5-4 раза, отсюда ≈18-20 € с одной. Каждая новая сторис со ссылкой добавляет новых.</p>
+</section>
+
+<section>
+<h2>Как начать</h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><b>Напиши нам</b><span><a href="https://t.me/biohack_support" style="font-weight:800;color:var(--ink)">@biohack_support</a> в Телеграме</span></div>
+<div class="step"><div class="n">2</div><b>Доступ и ссылка</b><span>Приложение и твоя личная ссылка</span></div>
+<div class="step"><div class="n">3</div><b>Расскажи</b><span>Сторис, рилс или пост, как тебе удобно</span></div>
+<div class="step"><div class="n">4</div><b>Выплаты</b><span>Каждую неделю, на карту или в USDT</span></div>
+</div>
+</section>
+
+<section class="cta" id="cta">
+<p class="lead" style="font-weight:700">Хочешь в партнёры? Пиши в Телеграм</p>
+<a class="handle" href="https://t.me/biohack_support">@biohack_support</a>
+<a class="btn" href="https://t.me/biohack_support">Написать в Телеграм</a>
+<p class="note">Ответим и всё расскажем</p>
+</section>
+
+<p class="note" style="font-size:13px;color:var(--faint)">Расчёты это примеры, а не обещание. Начисляем за реальные оплаты после 14 дней. Нельзя: спам, накрутки, обещания вылечить.</p>
+</main>
+
+<div class="sticky" id="sticky"><a class="btn" href="https://t.me/biohack_support">Хочу в партнёры</a></div>
+<script>
+(function(){
+  var s=document.getElementById('sticky'), c=document.getElementById('cta');
+  if(!('IntersectionObserver' in window)||!s||!c) return;
+  new IntersectionObserver(function(e){ s.classList.toggle('hide', e[0].isIntersecting); },{threshold:0.2}).observe(c);
+})();
+</script>
+</body>
+</html>
