@@ -75,7 +75,7 @@ table.money th,table.money td{padding:12px 14px;border-bottom:1px solid var(--li
 table.money th:first-child,table.money td:first-child{text-align:left}
 table.money thead th{background:#F6E3EC;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
 table.money tbody tr:last-child td{border-bottom:none;background:var(--tint)}
-table.money td{font-weight:700}
+table.money td{font-weight:700;white-space:nowrap}
 table.money td.top{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;color:var(--kicker)}
 
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -156,16 +156,20 @@ table.money td.top{font-family:'Unbounded',system-ui,sans-serif;font-weight:800;
 </section>
 
 <section>
-<div><p class="kicker">Сколько можно заработать</p><h2>≈1&nbsp;900 € за 100 клиенток</h2></div>
+<div><p class="kicker">Сколько можно заработать</p><h2>До 6&nbsp;240 € за 100 клиенток</h2></div>
+<div class="stats">
+<div class="stat"><b>5,20 €</b><span>40% с каждой оплаты 13 €</span></div>
+<div class="stat" style="background:var(--tint)"><b>до 62 €</b><span>с одной клиентки за год: 5,20 € × 12 месяцев</span></div>
+</div>
 <table class="money">
-<thead><tr><th scope="col">Оплатили</th><th scope="col">1-й месяц</th><th scope="col">Всего</th></tr></thead>
+<thead><tr><th scope="col">Оплатили</th><th scope="col">1-й месяц</th><th scope="col">Максимум за год</th></tr></thead>
 <tbody>
-<tr><td>20</td><td>104 €</td><td>≈380 €</td></tr>
-<tr><td>50</td><td>260 €</td><td>≈950 €</td></tr>
-<tr><td>100</td><td>520 €</td><td class="top">≈1&nbsp;900 €</td></tr>
+<tr><td>20</td><td>104 €</td><td>до 1&nbsp;248 €</td></tr>
+<tr><td>50</td><td>260 €</td><td>до 3&nbsp;120 €</td></tr>
+<tr><td>100</td><td>520 €</td><td class="top">до 6&nbsp;240 €</td></tr>
 </tbody>
 </table>
-<p class="note">5,20 € с каждой оплаты 13 €. В среднем клиентка платит 3,5-4 раза, отсюда ≈18-20 € с одной. Каждая новая сторис со ссылкой добавляет новых.</p>
+<p class="note">Максимум, если клиентка продлевает подписку все 12 месяцев. В среднем клиентки платят <span style="white-space:nowrap">3,5-4</span> раза. Каждая новая сторис со ссылкой добавляет новых.</p>
 </section>
 
 <section>
