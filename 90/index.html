@@ -57,6 +57,11 @@ ol.steps>li{counter-increment:s;position:relative;padding-left:40px;margin:14px 
 ol.steps>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#E7A9BC;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
 ol.steps b{color:#3E3550}
 .note{background:#F9E1EA;border-radius:14px;padding:11px 14px;margin-top:10px;font-size:14.5px;color:#5A4060}
+.hey{display:flex;gap:14px;background:linear-gradient(150deg,#F9E1EA,#EEE8F5);border:1.5px solid #E7A9BC;border-radius:22px;padding:18px;margin-bottom:14px}
+.hey .phone{width:42px;height:56px;flex:none;margin-top:2px}
+.hey-t{font-family:"Lora",Georgia,serif;font-weight:600;font-size:20px;color:#6F5F92;line-height:1.25}
+.hey p{margin:6px 0 0;font-size:15.5px}
+.hey .hey-s{font-size:14px;color:#6A5A78;margin-top:10px}
 .tip{background:#EEF6F0;border-radius:14px;padding:11px 14px;margin-top:12px;font-size:14.5px;color:#3F5B47}
 .small{font-size:14.5px;color:#5A5070}
 .foot{text-align:center;color:#8B7AA8;font-size:14px;margin-top:30px}
@@ -72,7 +77,7 @@ ol.steps b{color:#3E3550}
   <h1>90-ДНЕВКА</h1>
   <div class="sub">Сад желаний</div>
   <div class="dates">с 1 января по 31 марта 2027</div>
-  <p>Здесь все файлы практики: тетрадь и шпаргалка для телефона и версии для печати на A4.</p>
+  <p>Здесь все файлы практики. Тетрадь можно заполнять прямо в телефоне или распечатать на A4.</p>
   <img class="cov" src="/90/img/cover.jpg" alt="Обложка рабочей тетради «90-дневка. Сад желаний»" width="560" height="795">
 </header>
 <div class="hero-pad"></div>
@@ -81,10 +86,18 @@ ol.steps b{color:#3E3550}
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6"/><ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(72)"/>
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(216)"/>
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(288)"/></g><circle r="2.8" fill="#E39BB3"/></svg>Для телефона и планшета</h2>
+<div class="hey">
+  <svg class="phone" viewBox="0 0 48 64" aria-hidden="true"><rect x="6" y="2" width="36" height="60" rx="8" fill="#fff" stroke="#6F5F92" stroke-width="2.2"/><path d="M13 18h22M13 26h22M13 34h22M13 42h14" stroke="#D9CFE9" stroke-width="2" stroke-linecap="round"/><path d="M13 26h13" stroke="#E39BB3" stroke-width="2.6" stroke-linecap="round"/><path d="M27 22v8" stroke="#6F5F92" stroke-width="1.6"/><circle cx="24" cy="55" r="2.2" fill="#D9CFE9"/></svg>
+  <div>
+    <div class="hey-t">Заполняйте прямо в телефоне</div>
+    <p>Мы сделали для вас классную возможность. Не хочется или негде распечатать? Тетрадь можно заполнять прямо на телефоне или планшете: дважды нажмите на любую строчку и пишите, как в заметках. Так удобно, и тетрадь всегда с вами.</p>
+    <p class="hey-s">Чтобы записи сохранились, сначала нажмите ниже «Сохранить на телефон». На iPhone тетрадь появится в приложении «Файлы», в папке «Загрузки»: открывайте и заполняйте ее оттуда. На Android откройте сохраненный файл в Adobe Acrobat Reader.</p>
+  </div>
+</div>
 <div class="card">
   <div class="file"><img src="/90/img/cover.jpg" alt="" width="560" height="795">
     <div><div class="t">Рабочая тетрадь</div><div class="m">PDF, 32 страницы</div>
-    <div class="d">Пишите прямо в файле или по ее страницам в любой тетради.</div></div></div>
+    <div class="d">Заполняйте прямо в телефоне или пишите по ее страницам в любой тетради.</div></div></div>
   <a class="btn" href="/90/files/90-dnevka.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Открыть тетрадь<small>PDF, 0,2 МБ</small></span></a>
   <a class="btn soft" href="/90/files/90-dnevka.pdf" download="90-дневка. Рабочая тетрадь.pdf"><span>Сохранить на телефон</span></a>
 </div>
@@ -100,14 +113,11 @@ ol.steps b{color:#3E3550}
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6"/><ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(72)"/>
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(216)"/>
 <ellipse cx="0" cy="-6" rx="4.2" ry="5.6" transform="rotate(288)"/></g><circle r="2.8" fill="#E39BB3"/></svg>Распечатать на A4</h2>
-<p class="lead">Тетрадь печатается брошюрой: на каждой стороне листа A4 по две страницы. Сложите листы пополам, и получится тетрадь A5. Тетрадь это 8 листов, шпаргалка 2 листа.</p>
+<p class="lead">Тетрадь печатается брошюрой: на каждой стороне листа A4 по две страницы. Это 8 листов: сложите их пополам, и получится тетрадь A5.</p>
 
 <div class="card">
   <div class="ph"><svg class="big" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="18" width="32" height="16" rx="4" fill="#EEE8F5" stroke="#6F5F92" stroke-width="2"/><path d="M15 18V8h18v10" fill="#fff" stroke="#6F5F92" stroke-width="2"/><path d="M15 30h18v12H15z" fill="#fff" stroke="#6F5F92" stroke-width="2"/><circle cx="34" cy="24" r="1.8" fill="#E39BB3"/><path d="M19 37h10M19 40h7" stroke="#B9A4C9" stroke-width="1.6" stroke-linecap="round"/></svg><h3>Принтер сам печатает с двух сторон</h3></div>
-  <div class="row">
-    <a class="btn" href="/90/files/90-dnevka-pechat-dvustoronnyaya.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Тетрадь<small>8 листов</small></span></a>
-    <a class="btn soft" href="/90/files/shpargalka-pechat-dvustoronnyaya.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Шпаргалка<small>2 листа</small></span></a>
-  </div>
+  <a class="btn" href="/90/files/90-dnevka-pechat-dvustoronnyaya.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Скачать для печати<small>8 листов A4</small></span></a>
   <div class="lbl">Настройки печати</div>
   <ul class="set">
     <li>Бумага A4, масштаб 100%.</li>
@@ -119,24 +129,16 @@ ol.steps b{color:#3E3550}
 
 <div class="card">
   <div class="ph"><svg class="big" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="18" width="32" height="16" rx="4" fill="#EEE8F5" stroke="#6F5F92" stroke-width="2"/><path d="M15 18V8h18v10" fill="#fff" stroke="#6F5F92" stroke-width="2"/><path d="M15 30h18v12H15z" fill="#fff" stroke="#6F5F92" stroke-width="2"/><circle cx="34" cy="24" r="1.8" fill="#E39BB3"/><path d="M41 6c4 3 5 8 3 12" fill="none" stroke="#E39BB3" stroke-width="2" stroke-linecap="round"/><path d="M42 18l2 1 1-2.5" fill="none" stroke="#E39BB3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Переворачиваю листы вручную</h3></div>
-  <p class="small" style="margin:12px 0 0">Печатаете в два шага: сначала лицевые стороны, потом обороты.</p>
-  <div class="lbl">Тетрадь</div>
   <div class="row">
     <a class="btn" href="/90/files/90-dnevka-pechat-shag1.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Шаг 1<small>лицевые стороны</small></span></a>
     <a class="btn" href="/90/files/90-dnevka-pechat-shag2.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Шаг 2<small>обороты</small></span></a>
   </div>
-  <div class="lbl">Шпаргалка</div>
-  <div class="row">
-    <a class="btn soft" href="/90/files/shpargalka-pechat-shag1.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Шаг 1<small>лицевые стороны</small></span></a>
-    <a class="btn soft" href="/90/files/shpargalka-pechat-shag2.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 2v5h5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Шаг 2<small>обороты</small></span></a>
-  </div>
   <ol class="steps">
-    <li><b>Напечатайте «Шаг 1».</b> Перед этим поставьте карандашом крестик на верхнем листе в лотке: он окажется на листе с обложкой. Крестик на стороне с печатью? Значит, принтер печатает на верхней стороне листа. На чистой стороне? Значит, на нижней.</li>
-    <li><b>Проверьте на обложке.</b> Положите лист с обложкой в лоток чистой стороной туда, где печатает принтер. Напечатайте из «Шага 2» только страницу 1. Согните лист пополам: за обложкой должна быть страница 2, и не вверх ногами.
-      <div class="note">Не получилось? Напечатайте обложку заново (страница 1 из «Шага 1»), разверните лист другим краем вперед и повторите.</div></li>
-    <li><b>Напечатайте остальные обороты.</b> Положите листы так же, как обложку, по порядку номеров внизу справа: первым в принтер идет лист со страницей 3, за ним 5, 7 и дальше. В «Шаге 2» выберите страницы со 2-й до последней.</li>
+    <li><b>Напечатайте «Шаг 1».</b> Это лицевые стороны всех листов.</li>
+    <li><b>Положите листы обратно в лоток</b> чистой стороной туда, где печатает ваш принтер. Первым в принтер должен пойти лист с обложкой.</li>
+    <li><b>Напечатайте «Шаг 2».</b> Это обороты.</li>
   </ol>
-  <p class="small">Шпаргалка печатается так же, только листов два.</p>
+  <div class="tip">Каждый принтер берет бумагу по-своему. Чтобы не испортить листы, сначала напечатайте из «Шага 2» только страницу 1 и проверьте, что оборот не вверх ногами.</div>
 </div>
 
 <div class="card">
